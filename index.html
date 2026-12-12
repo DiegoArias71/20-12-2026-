@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Invitación</title>
+</head>
+
+<body>
+
+    <audio id="miCancion" src="musica/tuyo.mp3"></audio>
+
+    <header>
+        <img src="imagenes/papucho.jpg" alt="logo" class="imagen_sushi">
+    </header>
+
+    <section>
+
+        <div class="galeria">
+            <img src="imagenes/gal1.jpg" alt="" class="imagen">
+            <img src="imagenes/gal2.jpg" alt="" class="imagen">
+            <img src="imagenes/gal3.jpg" alt="" class="imagen">
+            <img src="imagenes/gal4.jpg" alt="" class="imagen">
+            <img src="imagenes/gal5.jpg" alt="" class="imagen">
+            <img src="imagenes/gal6.jpg" alt="" class="imagen">
+            <img src="imagenes/gal7.jpg" alt="" class="imagen">
+            <img src="imagenes/gal8.jpg" alt="" class="imagen">
+            <img src="imagenes/gal9.jpg" alt="" class="imagen">
+            <img src="imagenes/gal10.jpg" alt="" class="imagen">
+            <img src="imagenes/gal11.jpg" alt="" class="imagen">
+            <img src="imagenes/gal12.jpg" alt="" class="imagen">
+        </div>
+    </section>
+
+    <section>
+
+        <div class="texto_foto">
+            <h2>Da clic en la foto que está aquí abajo</h2>
+        </div>
+
+        <div class="foto_musica">
+            <img src="imagenes/papucho_parlante.jpg" alt="" class="papucho">
+        </div>
+
+    </section>
+
+    <section>
+
+        <div class="poema">
+            <img src="imagenes/foto_poema.jpg" alt="" class="foto_poema">
+
+            <div class="poema_txt">
+                <h1>
+                Intenté escribir una carta, <br>
+                pero me salió un poema. <br>
+                Las palabras se quedan cortas <br>
+                ante el horizonte que imagino contigo <br><br>
+                Con el corazón escribo, <br>
+                pues con el corazón te pienso. <br>
+                Amor, amor de ti <br>
+                muero de amor por ti, amor. <br>
+                Te amo, mi amor tuyo <br>
+                tuyo soy, amor mío.
+                </h1>
+            </div>
+        
+        </div>
+        
+    </section>
+
+    <section>
+
+        <div class="fecha">
+            <h1>20/12/2026 <br>
+                ?
+            </h1>
+        </div>
+
+    </section>
+
+    <script>
+
+    const cancion = document.getElementById("miCancion");
+
+    const imagenes = document.querySelectorAll(".papucho");
+
+    imagenes.forEach(function(imagen){
+
+        imagen.addEventListener("click", function(){
+
+            cancion.play();
+
+        });
+
+    });
+
+</script>
+
+</body>
+</html>
